@@ -13,8 +13,8 @@ The goal of this project is to build a scalable, maintainable URL shortener whil
 - **DNS/Proxy:** Cloudflare (Optional)
 
 ## 📖 Wiki Navigation
-- **[Architecture](./Architechture.md)**: A high-level overview of the system design, including Mermaid diagrams of the request flow, deployment architecture, and the data model.
-- **[Architecture Decisions](./Architecture-Decisions.md)**: A comprehensive log of Architecture Decision Records (ADRs) explaining the *why* behind every major technical choice.
+- **[Architecture](./Architechture)**: A high-level overview of the system design, including Mermaid diagrams of the request flow, deployment architecture, and the data model.
+- **[Architecture Decisions](./Architecture-Decisions)**: A comprehensive log of Architecture Decision Records (ADRs) explaining the *why* behind every major technical choice.
 
 ## 📅 Build Roadmap
 The project follows a phased implementation strategy:
