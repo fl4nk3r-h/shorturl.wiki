@@ -2,7 +2,7 @@
 
 This page describes the current system architecture — what exists and how
 it fits together. For *why* each choice was made, see
-[Architecture Decisions](./architecture-decisions.md).
+[Architecture Decisions](./architecture-decisions).
 
 ---
 
@@ -147,7 +147,7 @@ sequenceDiagram
 
 ## Build phase status
 
-See [Architecture Decisions](./architecture-decisions.md#phased-build-order)
+See [Architecture Decisions](./Architecture-Decisions#phased-build-order)
 for the full phase list and reasoning. Update the checklist below as each
 phase ships and redeploys:
 
