@@ -9,6 +9,24 @@ pieces of logic would need to change for unrelated reasons, they're
 separate files, even if they're small.
 
 ---
+ 
+## Module pages
+ 
+| Module | Status | Page |
+|---|---|---|
+| `url/` | Built — Phase 0 | [Module: url/](./Module-url) |
+| `redirect/` | Built — Phase 0 | [Module: redirect/](./Module-redirect) |
+| `ratelimit/` | Designed, not yet built — Phase 3 | [Module: ratelimit/](./Module-ratelimit) |
+| `analytics/` | Designed, not yet built — Phase 5 | [Module: analytics/](./Module-analytics) |
+| `common/` | Built — grows as needed | [Module: common/](./Module-common) |
+ 
+"Designed, not yet built" pages document the plan ahead of
+implementation, deliberately matching the phased build order — the code
+doesn't exist in the repo until its phase ships, but the design is
+settled ahead of time so the phase itself is just execution, not
+re-deciding things under time pressure.
+ 
+---
 
 ## Root
 
