@@ -138,6 +138,12 @@ reaching around it.
 | `expires_at` | Nullable (Phase 1) |
 | `click_count` | Denormalized, updated on redirect |
 
+## Internal Structure
+| Class | Responsibility | Notes | Implementation Notes |
+|-------|----------------|-------|----------------------|
+| CodeGenerator | Utility class responsible for generating unique, random, alphanumeric short codes. |It uses a Base62 alphabet which are URL-friendly | [Code-Generator](./Code-Generator-implementation)
+| ...
+
 ## Related decisions
 
 [ADR-005](./Architecture-Decisions.md#adr-005) (service boundary) ·
