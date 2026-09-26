@@ -146,6 +146,6 @@ reaching around it.
 
 ## Related decisions
 
-[ADR-005](./Architecture-Decisions.md#adr-005) (service boundary) ·
-[ADR-006](./Architecture-Decisions.md#adr-006) (code generation) ·
-[ADR-009](./Architecture-Decisions.md#adr-009) (SSRF validation)
+[ADR-005](./Architecture-Decisions#adr-005) (service boundary) ·
+[ADR-006](./Architecture-Decisions#adr-006) (code generation) ·
+[ADR-009](./Architecture-Decisions#adr-009) (SSRF validation)
