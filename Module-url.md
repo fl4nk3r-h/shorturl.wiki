@@ -129,14 +129,14 @@ reaching around it.
 
 **`short_urls`**
 
-| Column | Notes |
-|---|---|
-| `id` | Internal PK, never exposed |
-| `code` | Random Base62, unique + indexed |
-| `target_url` | |
-| `created_at` | |
-| `expires_at` | Nullable (Phase 1) |
-| `click_count` | Denormalized, updated on redirect |
+| Column | Type/Constraint | Notes |
+|---|---|---|
+| `id` | `Long`,generated | Internal PK, never exposed |
+| `code` | `String`,length 7, unique, not null | Random Base62, unique + indexed |
+| `target_url` | `String`, length 2048, not null | The destination. |
+| `created_at` | `Instant`, not null | When the link was made. |
+| `expires_at` | `Instant` Nullable (Phase 1) | Optional expiry, added in Phase 1. `null` means the link never expires. |
+| `click_count` | `long`, not null | A denormalized counter, updated on redirect |
 
 ## Internal Structure
 | Class | Responsibility | Notes | Implementation Notes |
